@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# Output / results
+output/
+results/
+*.vtk
+*.vtu
+*.pvd
+*.xdmf
+*.h5
+
+# Mesh intermediates
+*.msh
+*.med
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
